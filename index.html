@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>San Daniele Comboni · mille vite per la missione</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Kalam:wght@300;400&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Contatore fisso: si aggiorna con lo scorrimento -->
+  <div class="hud" aria-hidden="true">
+    <span class="hud__name">Daniele Comboni</span>
+    <span class="hud__year"><b id="hudYear">1831</b></span>
+  </div>
+
+  <header class="hero" data-year="1831">
+    <div class="hero__inner">
+      <h1 class="hero__title"><span>San Daniele</span> <span>Comboni</span></h1>
+      <p class="hero__sub">mille vite per la missione</p>
+      <p class="hero__hint">Scorri per seguire il suo cammino</p>
+    </div>
+  </header>
+
+  <main id="timeline" class="timeline">
+
+    <div class="line" aria-hidden="true">
+      <div class="line__track"></div>
+      <div class="line__fill"><span class="line__tip"></span></div>
+    </div>
+
+    <!-- ===================== PANNELLO 1 ===================== -->
+
+    <article class="event event--left" data-year="1831">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1831</span><span class="date__day">15 marzo</span></p>
+        <p class="lead">Nasce a Limone sul Garda.</p>
+        <p class="more">Il padre Luigi e la madre Domenica Pace sono umili braccianti, impiegati nella tenuta di un lontano parente nei pressi di Limone sul Garda. Daniele era l’unico sopravvissuto di otto fratelli.</p>
+      </div>
+      <div class="event__media">
+        <figure class="fig fig--circle"><img src="pics/p1-limone.jpg" alt="Limone sul Garda"></figure>
+        <figure class="fig fig--map"><img src="pics/p1-italia.jpg" alt="Carta d’Italia con Limone sul Garda indicato"></figure>
+        <figure class="fig fig--portrait"><img src="pics/p1-ritratto.jpg" alt="Ritratto d’epoca"></figure>
+      </div>
+    </article>
+
+    <article class="event event--right" data-year="1843">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1843</span><span class="date__day">20 febbraio</span></p>
+        <p class="lead"><strong>Verona:</strong> entra nell’Istituto Mazza che offre educazione a giovani poveri.</p>
+        <p class="more">Don Nicola Mazza nel 1828 ha fondato un Istituto per ragazze orfane, alle quali garantire un’istruzione elementare. Nel 1833 fonda l’Istituto maschile per permettere ai ragazzi meno abbienti di proseguire negli studi.</p>
+      </div>
+      <div class="event__media">
+        <figure class="fig fig--circle"><img src="pics/p1-mazza.jpg" alt="Don Nicola Mazza con due ragazzi"></figure>
+      </div>
+    </article>
+
+    <blockquote class="quote"><p>“La Missione è la mia vera vocazione”</p></blockquote>
+
+    <article class="event event--left" data-year="1849">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1849</span><span class="date__day">6 gennaio</span></p>
+        <p class="lead">Inginocchiato davanti a don Nicola Mazza, Daniele, non ancora diciottenne, giura di consacrarsi alla missione dell’Africa Centrale.</p>
+      </div>
+    </article>
+
+    <article class="event event--right" data-year="1854">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1854</span><span class="date__day">31 dicembre</span></p>
+        <p class="lead">È ordinato sacerdote.</p>
+      </div>
+    </article>
+
+    <article class="event event--left" data-year="1855">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1855</span><span class="date__day">Estate</span></p>
+        <p class="lead"><strong>Buttaprieta</strong> (Verona): assiste le persone colpite dal colera.</p>
+      </div>
+    </article>
+
+    <section class="interlude">
+      <figure class="fig fig--wide"><img src="pics/p1-giovani-africani.jpg" alt="Giovani africani che sfogliano una rivista missionaria"></figure>
+    </section>
+
+    <article class="event event--right" data-year="1857">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1857</span><span class="date__day">9 agosto</span></p>
+        <p class="lead">Padre Giovanni Marani, suo direttore spirituale, lo rassicura sulla sua vocazione.</p>
+      </div>
+    </article>
+
+    <!-- ===================== PANNELLO 2 ===================== -->
+
+    <section class="chapter">
+      <h2>Passione per l’Africa</h2>
+      <figure class="fig fig--wide"><img src="pics/p2-scuola.jpg" alt="Una lezione in una scuola di missione"></figure>
+    </section>
+
+    <section class="journey" data-year="1857">
+      <div class="journey__dot"></div>
+      <div class="journey__card">
+        <header class="journey__head"><h2>Primo Viaggio</h2><p>Settembre 1857 – gennaio 1859</p></header>
+        <div class="journey__grid">
+          <figure class="journey__map">
+            <img src="pics/map-primo.jpg" alt="Mappa dell’Africa nord-orientale (1885), area del primo viaggio">
+            <svg class="route-layer" viewBox="0 0 700 850" aria-hidden="true">
+              <path class="route" data-points="75,45 110,85 150,130 190,180 225,225 285,252 335,268 368,280 392,288 372,306 375,320 372,350 385,385 388,420 392,455 412,485 438,510 445,540 400,575 355,592 358,625 378,665 395,700 392,745 430,745"/>
+              <g class="pin" data-x="75"  data-y="45"><g class="pin__inner"><circle r="18"/><text>1</text></g></g>
+              <g class="pin" data-x="392" data-y="288"><g class="pin__inner"><circle r="18"/><text>2</text></g></g>
+              <g class="pin" data-x="392" data-y="745"><g class="pin__inner"><circle r="18"/><text>3</text></g></g>
+              <g class="pin" data-x="430" data-y="745"><g class="pin__inner"><circle r="18"/><text>4</text></g></g>
+            </svg>
+          </figure>
+          <div class="journey__info">
+            <p class="note">Il primo viaggio di Comboni in Africa è una spedizione organizzata da don Mazza con sei missionari. Tre di loro muoiono poco dopo. Comboni, sfinito dalle febbri, è costretto a tornare in patria.</p>
+            <ol class="stops">
+              <li><b>1</b><span><em>10 settembre 1857</em>Trieste – Gerusalemme</span></li>
+              <li><b>2</b><span><em>2 – 14 ottobre 1857</em>Pellegrinaggio in Terra Santa</span></li>
+              <li><b>3</b><span><em>14 febbraio 1858</em>Arrivo a Santa Croce</span></li>
+              <li><b>4</b><span><em>15 gennaio 1859</em>Lascia Santa Croce</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey" data-year="1860">
+      <div class="journey__dot"></div>
+      <div class="journey__card">
+        <header class="journey__head"><h2>Secondo Viaggio</h2><p>Dicembre 1860 – marzo 1861</p></header>
+        <div class="journey__grid">
+          <figure class="journey__map">
+            <img src="pics/map-secondo.jpg" alt="Mappa del Mediterraneo orientale e del Mar Rosso (1885), area del secondo viaggio">
+            <svg class="route-layer" viewBox="0 0 700 700" aria-hidden="true">
+              <path class="route" data-points="70,78 95,105 82,128 88,156 102,176 132,198 185,220 240,236 300,250 335,258 338,273 375,310 395,325 410,345 440,395 470,445 505,490 540,535 590,590 630,620 665,635 650,640 610,605 565,555 530,510 495,460 460,410 430,362 405,337 390,325 386,318 380,300 345,280 290,260 230,230 190,185 150,130 112,80 58,32"/>
+              <g class="pin" data-x="70" data-y="78"><g class="pin__inner"><circle r="18"/><text>1</text></g></g>
+              <g class="pin" data-x="665" data-y="635"><g class="pin__inner"><circle r="18"/><text>2</text></g></g>
+              <g class="pin" data-x="386" data-y="318"><g class="pin__inner"><circle r="18"/><text>3</text></g></g>
+              <g class="pin" data-x="58" data-y="32"><g class="pin__inner"><circle r="18"/><text>4</text></g></g>
+            </svg>
+          </figure>
+          <div class="journey__info">
+            <p class="note">Viaggio ad Aden su incarico di don Mazza, per riscattare alcuni bambini per i collegi aggregati all’Istituto di Verona, dei quali Comboni è nominato vicerettore.</p>
+            <ol class="stops">
+              <li><b>1</b><span><em>21 dicembre 1860</em>Parte da Roma</span></li>
+              <li><b>2</b><span><em>2 febbraio 1861</em>Riparte da Aden</span></li>
+              <li><b>3</b><span><em>18 febbraio 1861</em>Giunge al Cairo</span></li>
+              <li><b>4</b><span><em>18 marzo 1861</em>Ritorna a Verona</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="interlude">
+      <figure class="fig fig--tall"><img src="pics/p2-incontro.jpg" alt="Un incontro in una comunità africana"></figure>
+    </section>
+
+    <!-- ===================== PANNELLO 3 ===================== -->
+
+    <section class="chapter">
+      <h2>Rigenerare l’Africa<br>con l’Africa</h2>
+      <figure class="fig fig--wide"><img src="pics/p3-ragazzo-pittore.jpg" alt="Giovane africano che dipinge"></figure>
+    </section>
+
+    <article class="event event--left" data-year="1864">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1864</span><span class="date__day">15 settembre</span></p>
+        <p class="lead"><strong>Roma:</strong> mentre prega sulla tomba di San Pietro, “riceve dall’alto” l’ispirazione del <em>Piano per la Rigenerazione dell’Africa</em>.</p>
+      </div>
+    </article>
+
+    <article class="event event--right" data-year="1864">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1864</span><span class="date__day">18 settembre</span></p>
+        <p class="lead">Presenta il <em>Piano per la Rigenerazione dell’Africa</em> al Card. Alessandro Barnabò, Prefetto di Propaganda Fide.</p>
+      </div>
+    </article>
+
+    <section class="journey journey--mini" data-year="1864">
+      <div class="journey__dot"></div>
+      <div class="journey__card">
+        <header class="journey__head"><h2>Viaggio di Animazione Missionaria</h2><p>Dicembre 1864 – maggio 1865</p></header>
+        <div class="journey__grid">
+          <figure class="journey__map"><img src="pics/p3-mappa-europa.jpg" alt="Mappa dell’Europa con l’itinerario"></figure>
+          <div class="journey__info">
+            <p class="note">Comboni viaggia per visitare le più prestigiose associazioni missionarie, spiegare il suo <em>Piano</em>, studiarne la fattibilità e cercare risorse.</p>
+            <ol class="stops">
+              <li><b>1</b><span>Roma</span></li>
+              <li><b>2</b><span>Lione</span></li>
+              <li><b>3</b><span>Parigi</span></li>
+              <li><b>4</b><span>Londra</span></li>
+              <li><b>5</b><span>Colonia</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey" data-year="1865">
+      <div class="journey__dot"></div>
+      <div class="journey__card">
+        <header class="journey__head"><h2>Terzo Viaggio</h2><p>Novembre 1865 – marzo 1866</p></header>
+        <div class="journey__grid">
+          <figure class="journey__map">
+            <img src="pics/map-terzo.jpg" alt="Mappa del Mediterraneo orientale e dell’Egitto (1885), area del terzo viaggio">
+            <svg class="route-layer" viewBox="0 0 500 490" aria-hidden="true">
+              <path class="route" data-points="55,45 90,85 130,130 170,180 205,225 265,252 315,268 318,283 340,302 355,320 352,350 365,385 368,420 368,432"/>
+              <g class="pin" data-x="55" data-y="45"><g class="pin__inner"><circle r="18"/><text>1</text></g></g>
+              <g class="pin" data-x="355" data-y="320"><g class="pin__inner"><circle r="18"/><text>2</text></g></g>
+              <g class="pin" data-x="368" data-y="432"><g class="pin__inner"><circle r="18"/><text>3</text></g></g>
+            </svg>
+          </figure>
+          <div class="journey__info">
+            <p class="note">Viaggio per studiare la divisione della Missione tra l’Istituto Mazza e i Francescani, secondo quanto stabilito da Propaganda Fide. Al Cairo ha intenzione di fondare collegi sulla base del <em>Piano</em>. Ritorna a Roma, senza aver raggiunto un accordo.</p>
+            <ol class="stops">
+              <li><b>1</b><span>Trieste</span></li>
+              <li><b>2</b><span>Il Cairo</span></li>
+              <li><b>3</b><span>Scellal</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article class="event event--left" data-year="1866">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1866</span></p>
+        <p class="lead">L’Istituto Mazza rinuncia al suo impegno nella Missione d’Africa.</p>
+        <p class="more">Il Card. Barnabò consiglia a Comboni la fondazione di un suo Istituto.</p>
+      </div>
+    </article>
+
+    <section class="journey journey--mini" data-year="1866">
+      <div class="journey__dot"></div>
+      <div class="journey__card">
+        <header class="journey__head"><h2>Viaggio di Animazione Missionaria</h2><p>Ottobre – novembre 1866</p></header>
+        <div class="journey__info">
+          <p class="note">Viaggia in Europa per cercare collaboratori per la missione.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PANNELLO 4 ===================== -->
+
+    <blockquote class="quote"><p>“Con gli occhi fissi in Gesù Cristo”</p></blockquote>
+
+    <article class="event event--right" data-year="1867">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1867</span><span class="date__day">7 maggio</span></p>
+        <p class="lead">Udienza presso Pio IX con 12 ragazze africane.</p>
+      </div>
+      <div class="event__media">
+        <figure class="fig fig--portrait"><img src="pics/p4-pio-ix.jpg" alt="Papa Pio IX"></figure>
+      </div>
+    </article>
+
+    <article class="event event--left" data-year="1867">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1867</span><span class="date__day">1 giugno</span></p>
+        <p class="lead">Fonda a Verona l’Istituto Missionario per l’Africa, nel quadro dell’<em>Opera del Buon Pastore</em>, associazione missionaria di appoggio alla rigenerazione dell’Africa.</p>
+      </div>
+      <div class="event__media">
+        <figure class="fig"><img src="pics/p4-verona.jpg" alt="L’edificio dell’Istituto a Verona"></figure>
+      </div>
+    </article>
+
+    <section class="journey" data-year="1867">
+      <div class="journey__dot"></div>
+      <div class="journey__card">
+        <header class="journey__head"><h2>Quarto Viaggio</h2><p>Novembre 1867 – giugno 1868</p></header>
+        <div class="journey__grid">
+          <figure class="journey__map">
+            <img src="pics/map-quarto.jpg" alt="Mappa del Mediterraneo e dell’Egitto (1885), area del quarto viaggio">
+            <svg class="route-layer" viewBox="0 0 580 380" aria-hidden="true">
+              <path class="route" data-points="60,55 95,95 115,155 142,228 210,238 290,244 360,254 415,268 418,283 440,302 455,320"/>
+              <g class="pin" data-x="60" data-y="55"><g class="pin__inner"><circle r="18"/><text>1</text></g></g>
+              <g class="pin" data-x="455" data-y="320"><g class="pin__inner"><circle r="18"/><text>2</text></g></g>
+            </svg>
+          </figure>
+          <div class="journey__info">
+            <p class="note">Spedizione missionaria in Egitto, dove fonda due collegi. Viaggia con 3 Camilliani, 3 suore di S. Giuseppe dell’Apparizione e 16 ragazze africane. Al Cairo (19 dicembre 1867) inizia due Istituti (maschile e femminile) secondo la linea del <em>Piano</em>.</p>
+            <ol class="stops">
+              <li><b>1</b><span>Marsiglia</span></li>
+              <li><b>2</b><span>Il Cairo</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey journey--mini" data-year="1868">
+      <div class="journey__dot"></div>
+      <div class="journey__card">
+        <header class="journey__head"><h2>Viaggio di Animazione Missionaria</h2><p>Luglio 1868</p></header>
+        <div class="journey__info">
+          <p class="note">Parte per un giro di animazione missionaria in Francia, Germania, Austria e Italia. Il 26 luglio, al Santuario mariano de La Salette, consacra l’Africa alla Madonna.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey" data-year="1869">
+      <div class="journey__dot"></div>
+      <div class="journey__card">
+        <header class="journey__head"><h2>Quinto Viaggio</h2><p>Febbraio 1869 – marzo 1870</p></header>
+        <div class="journey__grid">
+          <figure class="journey__map">
+            <img src="pics/map-quinto.jpg" alt="Mappa del Mediterraneo e dell’Egitto (1885), area del quinto viaggio">
+            <svg class="route-layer" viewBox="0 0 620 430" aria-hidden="true">
+              <path class="route" data-points="80,55 115,95 135,155 162,228 230,238 310,244 380,254 435,268 438,283 460,302 475,320"/>
+              <g class="pin" data-x="80" data-y="55"><g class="pin__inner"><circle r="18"/><text>1</text></g></g>
+              <g class="pin" data-x="475" data-y="320"><g class="pin__inner"><circle r="18"/><text>2</text></g></g>
+            </svg>
+          </figure>
+          <div class="journey__info">
+            <p class="note">Salpa con i primi due membri del suo Istituto di Verona. In maggio, apre una terza casa al Cairo per farne una scuola con insegnanti africani. Si dedica completamente all’Istituto in vista di una prossima apertura in Africa Centrale.</p>
+            <ol class="stops">
+              <li><b>1</b><span>Marsiglia</span></li>
+              <li><b>2</b><span>Il Cairo</span></li>
+            </ol>
+          </div>
+        </div>
+        <figure class="fig fig--wide"><img src="pics/p4-missionario.jpg" alt="Un missionario con alcuni bambini e anziani"></figure>
+      </div>
+    </section>
+
+    <!-- ===================== PANNELLO 5 ===================== -->
+
+    <article class="event event--left" data-year="1870">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1870</span><span class="date__day">24 giugno</span></p>
+        <p class="lead">Al Concilio Vaticano I, prepara un documento che viene sottoscritto da molti Padri Conciliari.</p>
+        <p class="more">Il 20 ottobre, il Concilio è sospeso.</p>
+      </div>
+    </article>
+
+    <section class="journey journey--mini" data-year="1870">
+      <div class="journey__dot"></div>
+      <div class="journey__card">
+        <header class="journey__head"><h2>Viaggio di Animazione Missionaria</h2><p>Dicembre 1870</p></header>
+      </div>
+    </section>
+
+    <article class="event event--right" data-year="1871">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1871</span><span class="date__day">Dicembre</span></p>
+        <p class="lead">Scrive le <em>Regole dell’Istituto delle Missioni per la Nigrizia</em>.</p>
+      </div>
+    </article>
+
+    <article class="event event--left" data-year="1872">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1872</span><span class="date__day">1 gennaio</span></p>
+        <p class="lead">Fonda l’Istituto femminile “Pie Madri della Nigrizia”.</p>
+      </div>
+      <div class="event__media">
+        <figure class="fig"><img src="pics/p5-suora.jpg" alt="Una Pia Madre della Nigrizia al lavoro"></figure>
+      </div>
+    </article>
+
+    <article class="event event--right" data-year="1872">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1872</span><span class="date__day">Gennaio</span></p>
+        <p class="lead">Fonda la rivista <em>Annali del Buon Pastore</em>, che nel 1883 diventerà la rivista <em>Nigrizia</em>.</p>
+      </div>
+      <div class="event__media">
+        <figure class="fig fig--portrait"><img src="pics/p5-nigrizia.jpg" alt="Copertina della rivista Nigrizia"></figure>
+      </div>
+    </article>
+
+    <article class="event event--left" data-year="1872">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1872</span><span class="date__day">26 maggio</span></p>
+        <p class="lead">È nominato Provicario Apostolico dell’Africa Centrale.</p>
+      </div>
+      <div class="event__media">
+        <figure class="fig fig--map"><img src="pics/p5-mappa-vicariato.jpg" alt="Mappa del Vicariato dell’Africa Centrale"></figure>
+      </div>
+    </article>
+
+    <blockquote class="quote"><p>“Mi impegno a far causa comune con ognuno di voi”</p></blockquote>
+
+    <section class="journey" data-year="1872">
+      <div class="journey__dot"></div>
+      <div class="journey__card">
+        <header class="journey__head"><h2>Sesto Viaggio</h2><p>Settembre 1872 – marzo 1876</p></header>
+        <div class="journey__grid">
+          <figure class="journey__map">
+            <img src="pics/map-sesto.jpg" alt="Mappa dell’Egitto e del Sudan (1885), area del sesto viaggio">
+            <svg class="route-layer" viewBox="0 0 500 730" aria-hidden="true">
+              <path class="route" data-points="35,35 70,75 110,120 150,170 185,215 245,242 295,258 298,273 320,292 335,310 332,340 345,375 348,410 348,422 352,445 372,475 398,500 405,530 360,565 315,582 308,600 305,622 305,645 305,670 340,635 375,592 405,530"/>
+              <g class="pin" data-x="35" data-y="35"><g class="pin__inner"><circle r="18"/><text>1</text></g></g>
+              <g class="pin" data-x="335" data-y="310"><g class="pin__inner"><circle r="18"/><text>2</text></g></g>
+              <g class="pin" data-x="348" data-y="422"><g class="pin__inner"><circle r="18"/><text>3</text></g></g>
+              <g class="pin" data-x="315" data-y="582"><g class="pin__inner"><circle r="18"/><text>4</text></g></g>
+              <g class="pin" data-x="305" data-y="622"><g class="pin__inner"><circle r="18"/><text>5</text></g></g>
+              <g class="pin" data-x="305" data-y="670"><g class="pin__inner"><circle r="18"/><text>6</text></g></g>
+              <g class="pin" data-x="405" data-y="530" data-at="1"><g class="pin__inner"><circle r="18"/><text>7</text></g></g>
+            </svg>
+          </figure>
+          <div class="journey__info">
+            <p class="note">Organizza una spedizione all’interno del Vicariato. L’11 maggio 1873, a Khartoum, prende possesso ufficiale della Missione. Fonda le stazioni missionarie di Berber e Delen fra i Nuba. Il 14 settembre 1873 consacra il Vicariato al Sacro Cuore di Gesù.</p>
+            <ol class="stops">
+              <li><b>1</b><span><em>20 settembre 1872</em>Trieste</span></li>
+              <li><b>2</b><span><em>26 gennaio 1873</em>Il Cairo</span></li>
+              <li><b>3</b><span>Scellal</span></li>
+              <li><b>4</b><span>Khartoum</span></li>
+              <li><b>5</b><span>El Obeid</span></li>
+              <li><b>6</b><span>Delen</span></li>
+              <li><b>7</b><span><em>13 novembre 1874</em>Berber</span></li>
+            </ol>
+          </div>
+        </div>
+        <figure class="fig fig--wide"><img src="pics/p5-marcia.jpg" alt="Una lunga marcia nella savana allagata"></figure>
+      </div>
+    </section>
+
+    <article class="event event--right" data-year="1877">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1877</span><span class="date__day">12 agosto</span></p>
+        <p class="lead"><strong>Roma:</strong> è consacrato vescovo.</p>
+      </div>
+    </article>
+
+    <section class="journey journey--mini" data-year="1877">
+      <div class="journey__dot"></div>
+      <div class="journey__card">
+        <header class="journey__head"><h2>Viaggio di Animazione Missionaria</h2><p>Novembre 1877</p></header>
+      </div>
+    </section>
+
+    <!-- ===================== PANNELLO 6 ===================== -->
+
+    <section class="journey" data-year="1877">
+      <div class="journey__dot"></div>
+      <div class="journey__card">
+        <header class="journey__head"><h2>Settimo Viaggio</h2><p>Dicembre 1877 – maggio 1879</p></header>
+        <div class="journey__grid">
+          <figure class="journey__map">
+            <img src="pics/map-settimo.jpg" alt="Mappa dell’Egitto e del Sudan (1885), area del settimo viaggio">
+            <svg class="route-layer" viewBox="0 0 500 550" aria-hidden="true">
+              <path class="route" data-points="55,35 42,58 48,86 62,106 92,128 145,150 200,166 260,180 295,188 298,203 320,222 335,240 332,270 345,305 348,340 352,375 372,405 398,430 405,460 360,495 315,512"/>
+              <g class="pin" data-x="55" data-y="35"><g class="pin__inner"><circle r="18"/><text>1</text></g></g>
+              <g class="pin" data-x="335" data-y="240"><g class="pin__inner"><circle r="18"/><text>2</text></g></g>
+              <g class="pin" data-x="315" data-y="512"><g class="pin__inner"><circle r="18"/><text>3</text></g></g>
+            </svg>
+          </figure>
+          <div class="journey__info">
+            <p class="note">La spedizione guidata da Comboni salpa da Napoli il 15 dicembre 1877. È accompagnato da tre sacerdoti, sei fratelli e cinque Pie Madri. Il villaggio cristiano di Malbes è già attivo. In Sudan c’è una terribile carestia e Comboni lancia appelli all’Europa per cercare aiuti. In aprile 1879, le suore di S. Giuseppe dell’Apparizione lasciano Khartoum, dopo 12 anni di collaborazione. Ammalato, ritorna in Italia nel maggio 1879.</p>
+            <ol class="stops">
+              <li><b>1</b><span><em>15 dicembre 1877</em>Napoli</span></li>
+              <li><b>2</b><span><em>2 gennaio 1878</em>Il Cairo</span></li>
+              <li><b>3</b><span>Khartoum</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article class="event event--left" data-year="1879">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1879</span><span class="date__day">3 agosto</span></p>
+        <p class="lead">Accoglie la proposta di mettere gli Stimmatini alla direzione del suo Istituto.</p>
+      </div>
+    </article>
+
+    <article class="event event--right" data-year="1879">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1879</span><span class="date__day">8 novembre</span></p>
+        <p class="lead">Da Verona invia una spedizione missionaria composta da due sacerdoti, sette fratelli e cinque suore.</p>
+      </div>
+    </article>
+
+    <section class="interlude">
+      <figure class="fig fig--tall"><img src="pics/p6-medico.jpg" alt="Un medico missionario accanto a un malato"></figure>
+    </section>
+
+    <section class="journey" data-year="1880">
+      <div class="journey__dot"></div>
+      <div class="journey__card">
+        <header class="journey__head"><h2>Ottavo Viaggio</h2><p>Novembre 1880</p></header>
+        <div class="journey__grid">
+          <figure class="journey__map">
+            <img src="pics/map-ottavo.jpg" alt="Mappa del Mar Rosso, del Sudan e del Kordofan (1885), area dell’ottavo viaggio">
+            <svg class="route-layer" viewBox="0 0 540 680" aria-hidden="true">
+              <path class="route" data-points="55,35 42,58 48,86 62,106 92,128 145,150 200,166 260,180 295,188 298,203 335,240 355,255 370,275 400,325 430,375 462,420 474,434 458,440 435,452 405,460 360,495 315,512 308,532 305,552 272,568 305,600"/>
+              <g class="pin" data-x="55" data-y="35"><g class="pin__inner"><circle r="18"/><text>1</text></g></g>
+              <g class="pin" data-x="458" data-y="440"><g class="pin__inner"><circle r="18"/><text>2</text></g></g>
+              <g class="pin" data-x="315" data-y="512"><g class="pin__inner"><circle r="18"/><text>3</text></g></g>
+              <g class="pin" data-x="305" data-y="552"><g class="pin__inner"><circle r="18"/><text>4</text></g></g>
+              <g class="pin" data-x="272" data-y="568"><g class="pin__inner"><circle r="18"/><text>5</text></g></g>
+              <g class="pin" data-x="305" data-y="600"><g class="pin__inner"><circle r="18"/><text>6</text></g></g>
+            </svg>
+          </figure>
+          <div class="journey__info">
+            <p class="note">Salpa da Napoli con 2 fratelli e 3 suore. Esplora i monti Nuba in vista di una nuova fondazione missionaria.</p>
+            <ol class="stops">
+              <li><b>1</b><span><em>27 novembre 1880</em>Napoli</span></li>
+              <li><b>2</b><span>Suakim</span></li>
+              <li><b>3</b><span>Khartoum</span></li>
+              <li><b>4</b><span>El Obeid</span></li>
+              <li><b>5</b><span>Malbes</span></li>
+              <li><b>6</b><span>Delen</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article class="event event--left" data-year="1881">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1881</span><span class="date__day">Luglio</span></p>
+        <p class="lead">Sottopone a Rauf Pascià, Governatore Generale del Sudan, un piano per l’abolizione della tratta degli schiavi nella regione dei Nubani.</p>
+        <p class="more"><em>Bakhita (futura Santa) visse da schiava a El Obeid dal 1876 al 1881. Fu liberata a Khartoum da un console italiano nel 1882 e portata in Italia.</em></p>
+      </div>
+      <div class="event__media">
+        <figure class="fig fig--circle"><img src="pics/p6-bakhita.jpg" alt="Santa Giuseppina Bakhita"></figure>
+      </div>
+    </article>
+
+    <article class="event event--right" data-year="1881">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1881</span><span class="date__day">9 agosto</span></p>
+        <p class="lead">Arriva a Khartoum ammalato.</p>
+      </div>
+    </article>
+
+    <article class="event event--left" data-year="1881">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1881</span><span class="date__day">Settembre</span></p>
+        <p class="lead">Subisce una campagna diffamatoria, che lo fa soffrire moltissimo.</p>
+      </div>
+    </article>
+
+    <article class="event event--right" data-year="1881">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1881</span><span class="date__day">4 ottobre</span></p>
+        <p class="lead">Scrive la sua ultima lettera da Khartoum.</p>
+      </div>
+    </article>
+
+    <article class="event event--left" data-year="1881">
+      <div class="event__dot"></div>
+      <div class="event__body">
+        <p class="date"><span class="date__year">1881</span><span class="date__day">10 ottobre</span></p>
+        <p class="lead">Alle 22.00 muore a Khartoum, attorniato da pochi missionari superstiti.</p>
+        <p class="more">È certo che l’opera che ha iniziato non muore con lui.</p>
+      </div>
+    </article>
+
+    <section class="finale" data-year="1881">
+      <figure class="fig fig--circle fig--big"><img src="pics/p6-comboni.jpg" alt="San Daniele Comboni"></figure>
+      <blockquote class="quote quote--final"><p>“Io muoio, ma la mia opera non morirà”</p></blockquote>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <p>San Daniele Comboni · 1831 – 1881</p>
+  </footer>
+
+  <script src="libs/gsap.min.js"></script>
+  <script src="libs/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
